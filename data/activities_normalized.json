@@ -42599,5 +42599,18 @@
     "start_date_local": "2026-11-27T13:32:34Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 10060.1,
+    "elevation_gain": 75.0,
+    "id": "21155902184",
+    "moving_time": 3823.0,
+    "name": "10km Long Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T16:00:05Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
