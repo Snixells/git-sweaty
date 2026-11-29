@@ -42612,5 +42612,18 @@
     "start_date_local": "2026-11-28T16:00:05Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 47913.7,
+    "elevation_gain": 289.0,
+    "id": "21168350521",
+    "moving_time": 7391.0,
+    "name": "45km Gravel",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-11-29T14:55:47Z",
+    "type": "GravelRide",
+    "year": 2026
   }
 ]
