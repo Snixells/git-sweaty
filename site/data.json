@@ -29546,6 +29546,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21199180678",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 11,
+      "name": "Mittagspaziergang",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21202194198",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -52232,6 +52241,15 @@
           "distance": 11949.7,
           "elevation_gain": 125.0,
           "moving_time": 9865.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21202194198"
+          ],
+          "count": 1,
+          "distance": 6434.8,
+          "elevation_gain": 70.0,
+          "moving_time": 5845.0
         }
       },
       "WeightTraining": {
@@ -52759,7 +52777,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:48:05.027095+00:00",
+  "generated_at": "2026-12-03T16:59:08.798996+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",
