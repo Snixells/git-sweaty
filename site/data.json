@@ -29573,6 +29573,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21226328575",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 11,
+      "name": "Gravel-Fahrt zur Mittagszeit",
+      "subtype": "GravelRide",
+      "type": "GravelRide",
+      "url": "https://www.strava.com/activities/21237530723",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 17,
+      "name": "6km Anschlusslauf",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21240202390",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -49371,6 +49389,15 @@
           "distance": 47913.7,
           "elevation_gain": 289.0,
           "moving_time": 7391.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21237530723"
+          ],
+          "count": 1,
+          "distance": 48883.5,
+          "elevation_gain": 310.0,
+          "moving_time": 7644.0
         }
       },
       "HighIntensityIntervalTraining": {
@@ -51133,6 +51160,15 @@
           "distance": 10094.2,
           "elevation_gain": 35.0,
           "moving_time": 3806.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21240202390"
+          ],
+          "count": 1,
+          "distance": 6055.9,
+          "elevation_gain": 18.0,
+          "moving_time": 1887.0
         }
       },
       "Swim": {
@@ -52813,7 +52849,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T22:16:17.851362+00:00",
+  "generated_at": "2026-12-05T22:06:51.879571+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",

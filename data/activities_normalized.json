@@ -42716,5 +42716,31 @@
     "start_date_local": "2026-12-04T13:22:09Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 48883.5,
+    "elevation_gain": 310.0,
+    "id": "21237530723",
+    "moving_time": 7644.0,
+    "name": "Gravel-Fahrt zur Mittagszeit",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-12-05T11:55:01Z",
+    "type": "GravelRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 6055.9,
+    "elevation_gain": 18.0,
+    "id": "21240202390",
+    "moving_time": 1887.0,
+    "name": "6km Anschlusslauf",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T17:19:20Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
