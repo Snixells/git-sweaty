@@ -29600,6 +29600,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21249826027",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 19,
+      "name": "Abendschwimmen",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21300298087",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51549,6 +51558,15 @@
           "distance": 900.0,
           "elevation_gain": 0.0,
           "moving_time": 1033.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21300298087"
+          ],
+          "count": 1,
+          "distance": 825.0,
+          "elevation_gain": 0.0,
+          "moving_time": 950.0
         }
       },
       "VirtualRide": {
@@ -52867,7 +52885,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:22:37.390072+00:00",
+  "generated_at": "2026-12-11T07:24:22.139295+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",
