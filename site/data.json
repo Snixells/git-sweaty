@@ -29609,6 +29609,24 @@
       "type": "Swim",
       "url": "https://www.strava.com/activities/21300298087",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 12,
+      "name": "Zwift - Rad - Frequenz - Motorik - VO2Max",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21308139702",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 14,
+      "name": "Gewichtstraining am Nachmittag",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21308392001",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51767,6 +51785,15 @@
           "distance": 37432.3,
           "elevation_gain": 359.0,
           "moving_time": 5888.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21308139702"
+          ],
+          "count": 1,
+          "distance": 36474.3,
+          "elevation_gain": 310.0,
+          "moving_time": 5093.0
         }
       },
       "Walk": {
@@ -52514,6 +52541,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2471.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21308392001"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 691.0
         }
       },
       "Workout": {
@@ -52885,7 +52921,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:24:22.139295+00:00",
+  "generated_at": "2026-12-12T07:20:33.909069+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",
