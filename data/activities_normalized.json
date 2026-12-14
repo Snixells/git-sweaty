@@ -42794,5 +42794,18 @@
     "start_date_local": "2026-12-11T14:19:26Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 54641.3,
+    "elevation_gain": 282.0,
+    "id": "21318638011",
+    "moving_time": 8779.0,
+    "name": "Gravel-Fahrt am Morgen",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-12-12T10:22:26Z",
+    "type": "GravelRide",
+    "year": 2026
   }
 ]

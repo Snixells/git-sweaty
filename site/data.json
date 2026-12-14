@@ -29627,6 +29627,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21308392001",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 10,
+      "name": "Gravel-Fahrt am Morgen",
+      "subtype": "GravelRide",
+      "type": "GravelRide",
+      "url": "https://www.strava.com/activities/21318638011",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -49434,6 +49443,15 @@
           "distance": 48883.5,
           "elevation_gain": 310.0,
           "moving_time": 7644.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21318638011"
+          ],
+          "count": 1,
+          "distance": 54641.3,
+          "elevation_gain": 282.0,
+          "moving_time": 8779.0
         }
       },
       "HighIntensityIntervalTraining": {
@@ -52921,7 +52939,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:20:33.909069+00:00",
+  "generated_at": "2026-12-14T05:23:59.671224+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",
