@@ -42807,5 +42807,18 @@
     "start_date_local": "2026-12-12T10:22:26Z",
     "type": "GravelRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 1300.0,
+    "elevation_gain": 0.0,
+    "id": "21343163139",
+    "moving_time": 2415.0,
+    "name": "Schwimmen am Nachmittag",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-14T15:13:41Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]

@@ -29636,6 +29636,15 @@
       "type": "GravelRide",
       "url": "https://www.strava.com/activities/21318638011",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 15,
+      "name": "Schwimmen am Nachmittag",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21343163139",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51603,6 +51612,15 @@
           "distance": 825.0,
           "elevation_gain": 0.0,
           "moving_time": 950.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21343163139"
+          ],
+          "count": 1,
+          "distance": 1300.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2415.0
         }
       },
       "VirtualRide": {
@@ -52939,7 +52957,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T05:23:59.671224+00:00",
+  "generated_at": "2026-12-15T11:46:59.432091+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",
