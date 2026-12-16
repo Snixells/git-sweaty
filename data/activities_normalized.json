@@ -42846,5 +42846,18 @@
     "start_date_local": "2026-12-15T21:22:22Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 1033.6,
+    "elevation_gain": 3.0,
+    "id": "21363736834",
+    "moving_time": 938.0,
+    "name": "Spaziergang am Morgen",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-16T09:59:27Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

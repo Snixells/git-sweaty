@@ -29663,6 +29663,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21358853585",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 9,
+      "name": "Spaziergang am Morgen",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21363736834",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -52448,6 +52457,15 @@
           "distance": 6434.8,
           "elevation_gain": 70.0,
           "moving_time": 5845.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21363736834"
+          ],
+          "count": 1,
+          "distance": 1033.6,
+          "elevation_gain": 3.0,
+          "moving_time": 938.0
         }
       },
       "WeightTraining": {
@@ -52993,7 +53011,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T07:15:18.184228+00:00",
+  "generated_at": "2026-12-16T22:27:53.659417+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",
