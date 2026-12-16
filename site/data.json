@@ -29645,6 +29645,24 @@
       "type": "Swim",
       "url": "https://www.strava.com/activities/21343163139",
       "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 19,
+      "name": "3x (5x 300Treshold/100VO2Max)",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21358540633",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 21,
+      "name": "Gewichtstraining in der Nacht",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21358853585",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51241,6 +51259,15 @@
           "distance": 14073.4,
           "elevation_gain": 81.0,
           "moving_time": 4708.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "21358540633"
+          ],
+          "count": 1,
+          "distance": 12117.8,
+          "elevation_gain": 0.0,
+          "moving_time": 4836.0
         }
       },
       "Swim": {
@@ -52586,6 +52613,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 691.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "21358853585"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1668.0
         }
       },
       "Workout": {
@@ -52957,7 +52993,7 @@
       }
     }
   },
-  "generated_at": "2026-12-15T11:46:59.432091+00:00",
+  "generated_at": "2026-12-16T07:15:18.184228+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",

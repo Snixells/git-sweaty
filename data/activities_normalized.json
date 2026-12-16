@@ -42820,5 +42820,31 @@
     "start_date_local": "2026-12-14T15:13:41Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 12117.8,
+    "elevation_gain": 0.0,
+    "id": "21358540633",
+    "moving_time": 4836.0,
+    "name": "3x (5x 300Treshold/100VO2Max)",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T19:54:45Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21358853585",
+    "moving_time": 1668.0,
+    "name": "Gewichtstraining in der Nacht",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T21:22:22Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
