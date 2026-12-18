@@ -42872,5 +42872,18 @@
     "start_date_local": "2026-12-17T19:01:17Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 66227.4,
+    "elevation_gain": 455.0,
+    "id": "21388132830",
+    "moving_time": 10177.0,
+    "name": "Gravel-Fahrt zur Mittagszeit",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-12-18T11:32:15Z",
+    "type": "GravelRide",
+    "year": 2026
   }
 ]
