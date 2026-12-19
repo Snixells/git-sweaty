@@ -42885,5 +42885,18 @@
     "start_date_local": "2026-12-18T11:32:15Z",
     "type": "GravelRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 16138.1,
+    "elevation_gain": 84.0,
+    "id": "21399268477",
+    "moving_time": 5711.0,
+    "name": "16km Long Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-19T13:44:52Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
