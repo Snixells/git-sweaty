@@ -42937,5 +42937,18 @@
     "start_date_local": "2026-12-23T09:06:18Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 9711.5,
+    "elevation_gain": 80.0,
+    "id": "21452674944",
+    "moving_time": 3176.0,
+    "name": "9km GA2",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-24T10:51:25Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

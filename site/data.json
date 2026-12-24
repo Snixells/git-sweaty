@@ -29726,6 +29726,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21441211575",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 10,
+      "name": "9km GA2",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21452674944",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51358,6 +51367,15 @@
           "distance": 11135.5,
           "elevation_gain": 0.0,
           "moving_time": 4233.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21452674944"
+          ],
+          "count": 1,
+          "distance": 9711.5,
+          "elevation_gain": 80.0,
+          "moving_time": 3176.0
         }
       },
       "Swim": {
@@ -53119,7 +53137,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:22:05.832789+00:00",
+  "generated_at": "2026-12-24T20:25:12.113742+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",
