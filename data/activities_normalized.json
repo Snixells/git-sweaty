@@ -42950,5 +42950,18 @@
     "start_date_local": "2026-12-24T10:51:25Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 13072.2,
+    "elevation_gain": 84.0,
+    "id": "21473786984",
+    "moving_time": 4595.0,
+    "name": "13km Long Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-26T13:28:46Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

@@ -29735,6 +29735,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21452674944",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 13,
+      "name": "13km Long Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21473786984",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -51376,6 +51385,15 @@
           "distance": 9711.5,
           "elevation_gain": 80.0,
           "moving_time": 3176.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21473786984"
+          ],
+          "count": 1,
+          "distance": 13072.2,
+          "elevation_gain": 84.0,
+          "moving_time": 4595.0
         }
       },
       "Swim": {
@@ -53137,7 +53155,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:21:11.072902+00:00",
+  "generated_at": "2026-12-26T19:14:46.756500+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/74832547",
   "repo": "Snixells/git-sweaty",
